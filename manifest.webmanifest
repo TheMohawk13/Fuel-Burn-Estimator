@@ -1,6 +1,6 @@
 {
-  "name": "Fuel Burn Estimator",
-  "short_name": "Fuel Burn",
+  "name": "Fuel Burn & Jug Tracker",
+  "short_name": "Fuel & Jugs",
   "description": "Pump-in vs. pump-out fuel burn per lap, plus jug scale weight to liters.",
   "start_url": "./",
   "scope": "./",
