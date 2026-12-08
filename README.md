@@ -1,4 +1,4 @@
-# Fuel Burn Estimator
+# Fuel Burn & Jug Tracker
 
 **Open it:** https://themohawk13.github.io/Fuel-Burn-Estimator/
 
